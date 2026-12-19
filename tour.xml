@@ -139,7 +139,7 @@
 	
 
 	
-	<scene name="scene_inicio360" title="Inicio" isvideopano="true" onstart="stopsound(all);" thumburl="panos/coralcerebro1.tiles/thumb.jpg" lat="" lng="" alt="" heading="">
+	<scene name="scene_inicio360" title="Inicio" isvideopano="true" onstart="stopallsounds(); playsound(bienvenida, 'audios/bienvenida.mp3', false, 0.8);" thumburl="panos/coralcerebro1.tiles/thumb.jpg" lat="" lng="" alt="" heading="">
 		
 		<control bouncinglimits="calc:image.sphere ? true : false" />
 
@@ -151,7 +151,7 @@
 		         url="images/bienvenida.png"
 		         ath="0" atv="0" torigin="view" oy="-35"
 		         width="1600" height="900" depth="1000"
-		         distorted="true" scale="0.75" zorder="100"
+		         distorted="true" scale="0.525" zorder="100"
 		         onclick="set(hotspot[cartel_bienvenida].visible,false); set(hotspot[nadando_inicio].visible,true);"
 		         />
 
@@ -193,7 +193,7 @@
 		         url="images/coral_cerebro.png"
 		         ath="0" atv="0" torigin="view" oy="-35"
 		         width="1600" height="900" depth="1000"
-		         distorted="true" scale="0.75" zorder="100"
+		         distorted="true" scale="0.525" zorder="100"
 		         visible="false"
 		         onclick="close_scene_poster(cartel_coral_cerebro,nadando_coralcerebro);"
 		         />
@@ -246,7 +246,7 @@
 		         url="images/erizo.png"
 		         ath="0" atv="0" torigin="view" oy="-35"
 		         width="1600" height="900" depth="1000"
-		         distorted="true" scale="0.75" zorder="100"
+		         distorted="true" scale="0.525" zorder="100"
 		         visible="false"
 		         onclick="close_scene_poster(cartel_erizo,nadando_erizo);"
 		         />
@@ -317,7 +317,7 @@
 		         url="images/georginas.png"
 		         ath="0" atv="0" torigin="view" oy="-35"
 		         width="1600" height="900" depth="1000"
-		         distorted="true" scale="0.75" zorder="100"
+		         distorted="true" scale="0.525" zorder="100"
 		         visible="false"
 		         onclick="close_scene_poster(cartel_georginas,nadando_georginas);"
 		         />
@@ -407,7 +407,7 @@
 		         url="images/esponjas_amarillas.png"
 		         ath="0" atv="0" torigin="view" oy="-35"
 		         width="1600" height="900" depth="1000"
-		         distorted="true" scale="0.75" zorder="100"
+		         distorted="true" scale="0.525" zorder="100"
 		         visible="false"
 		         onclick="close_scene_poster(cartel_esponjas_amarillas,nadando_esponjas);"
 		         />
@@ -471,7 +471,7 @@
 		         url="images/esponjas_rojas.png"
 		         ath="0" atv="0" torigin="view" oy="-35"
 		         width="1600" height="900" depth="1000"
-		         distorted="true" scale="0.75" zorder="100"
+		         distorted="true" scale="0.525" zorder="100"
 		         visible="false"
 		         onclick="close_scene_poster(cartel_esponjas_rojas,nadando_esponjaroja);"
 		         />
@@ -554,7 +554,7 @@
 		         url="images/creditos.png"
 		         ath="0" atv="0" torigin="view" oy="-35"
 		         width="1600" height="900" depth="1000"
-		         distorted="true" scale="0.75" zorder="100"
+		         distorted="true" scale="0.525" zorder="100"
 		         onclick="set(hotspot[cartel_creditos].visible,false); set(hotspot[cartel_referencias].visible,true);"
 		         />
 
@@ -562,7 +562,7 @@
 		         url="images/referencias.png"
 		         ath="0" atv="0" torigin="view" oy="-35"
 		         width="1600" height="900" depth="1000"
-		         distorted="true" scale="0.75" zorder="100"
+		         distorted="true" scale="0.525" zorder="100"
 		         visible="false"
 		         onclick="set(hotspot[cartel_referencias].visible,false); set(hotspot[cartel_fin].visible,true);"
 		         />
@@ -571,7 +571,7 @@
 		         url="images/fin.png"
 		         ath="0" atv="0" torigin="view" oy="-35"
 		         width="1600" height="900" depth="1000"
-		         distorted="true" scale="0.75" zorder="100"
+		         distorted="true" scale="0.525" zorder="100"
 		         visible="false"
 		         />
 

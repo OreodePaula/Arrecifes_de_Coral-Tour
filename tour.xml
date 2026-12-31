@@ -262,7 +262,7 @@
 
 		<hotspot name="newhs_2"
 		         group="scene_polygonal"
-		         fillcolor="0xFFD54F" fillalpha="0.45"
+		         fillcolor="0xC7DDF2" fillalpha="0.25"
 		         bordercolor="0xFFF59D" borderalpha="0.95" borderwidth="3"
 		         zorder="10"
 		         onclick="open_scene_poster(cartel_erizo,nadando_erizo);">
@@ -275,7 +275,7 @@
 
 		<hotspot name="newhs_3"
 		         group="scene_polygonal"
-		         fillcolor="0xFFD54F" fillalpha="0.45"
+		         fillcolor="0xC7DDF2" fillalpha="0.25"
 		         bordercolor="0xFFF59D" borderalpha="0.95" borderwidth="3"
 		         zorder="10"
 		         onclick="open_scene_poster(cartel_erizo,nadando_erizo);">
@@ -288,7 +288,7 @@
 
 		<hotspot name="newhs_4"
 		         group="scene_polygonal"
-		         fillcolor="0xFFD54F" fillalpha="0.45"
+		         fillcolor="0xC7DDF2" fillalpha="0.25"
 		         bordercolor="0xFFF59D" borderalpha="0.95" borderwidth="3"
 		         zorder="10"
 		         onclick="open_scene_poster(cartel_erizo,nadando_erizo);">
@@ -333,7 +333,7 @@
 
 		<hotspot name="newhs_1"
 		         group="scene_polygonal"
-		         fillcolor="0xFFD54F" fillalpha="0.45"
+		         fillcolor="0xC7DDF2" fillalpha="0.25"
 		         bordercolor="0xFFF59D" borderalpha="0.95" borderwidth="3"
 		         zorder="10"
 		         onclick="open_scene_poster(cartel_georginas,nadando_georginas);">
@@ -347,7 +347,7 @@
 
 		<hotspot name="newhs_2"
 		         group="scene_polygonal"
-		         fillcolor="0xFFD54F" fillalpha="0.45"
+		         fillcolor="0xC7DDF2" fillalpha="0.25"
 		         bordercolor="0xFFF59D" borderalpha="0.95" borderwidth="3"
 		         zorder="10"
 		         onclick="open_scene_poster(cartel_georginas,nadando_georginas);">
@@ -362,7 +362,7 @@
 
 		<hotspot name="newhs_3"
 		         group="scene_polygonal"
-		         fillcolor="0xFFD54F" fillalpha="0.45"
+		         fillcolor="0xC7DDF2" fillalpha="0.25"
 		         bordercolor="0xFFF59D" borderalpha="0.95" borderwidth="3"
 		         zorder="10"
 		         onclick="open_scene_poster(cartel_georginas,nadando_georginas);">
@@ -376,7 +376,7 @@
 
 		<hotspot name="newhs_4"
 		         group="scene_polygonal"
-		         fillcolor="0xFFD54F" fillalpha="0.45"
+		         fillcolor="0xC7DDF2" fillalpha="0.25"
 		         bordercolor="0xFFF59D" borderalpha="0.95" borderwidth="3"
 		         zorder="10"
 		         onclick="open_scene_poster(cartel_georginas,nadando_georginas);">
@@ -423,7 +423,7 @@
 
 		<hotspot name="newhs_1"
 		         group="scene_polygonal"
-		         fillcolor="0xFFD54F" fillalpha="0.45"
+		         fillcolor="0xC7DDF2" fillalpha="0.25"
 		         bordercolor="0xFFF59D" borderalpha="0.95" borderwidth="3"
 		         zorder="10"
 		         onclick="open_scene_poster(cartel_esponjas_amarillas,nadando_esponjas);">
@@ -440,7 +440,7 @@
 
 		<hotspot name="newhs_2"
 		         group="scene_polygonal"
-		         fillcolor="0xFFD54F" fillalpha="0.45"
+		         fillcolor="0xC7DDF2" fillalpha="0.25"
 		         bordercolor="0xFFF59D" borderalpha="0.95" borderwidth="3"
 		         zorder="10"
 		         onclick="open_scene_poster(cartel_esponjas_amarillas,nadando_esponjas);">
@@ -487,7 +487,7 @@
 
 		<hotspot name="newhs_1"
 		         group="scene_polygonal"
-		         fillcolor="0xFFD54F" fillalpha="0.45"
+		         fillcolor="0xC7DDF2" fillalpha="0.25"
 		         bordercolor="0xFFF59D" borderalpha="0.95" borderwidth="3"
 		         zorder="10"
 		         onclick="open_scene_poster(cartel_esponjas_rojas,nadando_esponjaroja);">
@@ -499,7 +499,7 @@
 
 		<hotspot name="newhs_2"
 		         group="scene_polygonal"
-		         fillcolor="0xFFD54F" fillalpha="0.45"
+		         fillcolor="0xC7DDF2" fillalpha="0.25"
 		         bordercolor="0xFFF59D" borderalpha="0.95" borderwidth="3"
 		         zorder="10"
 		         onclick="open_scene_poster(cartel_esponjas_rojas,nadando_esponjaroja);">
@@ -512,7 +512,7 @@
 
 		<hotspot name="newhs_3"
 		         group="scene_polygonal"
-		         fillcolor="0xFFD54F" fillalpha="0.45"
+		         fillcolor="0xC7DDF2" fillalpha="0.25"
 		         bordercolor="0xFFF59D" borderalpha="0.95" borderwidth="3"
 		         zorder="10"
 		         onclick="open_scene_poster(cartel_esponjas_rojas,nadando_esponjaroja);">
@@ -526,7 +526,7 @@
 
 		<hotspot name="newhs_4"
 		         group="scene_polygonal"
-		         fillcolor="0xFFD54F" fillalpha="0.45"
+		         fillcolor="0xC7DDF2" fillalpha="0.25"
 		         bordercolor="0xFFF59D" borderalpha="0.95" borderwidth="3"
 		         zorder="10"
 		         onclick="open_scene_poster(cartel_esponjas_rojas,nadando_esponjaroja);">
